@@ -1,0 +1,11 @@
+/* Small additions for the demo only. The design itself is in style.css (unchanged). */
+.demo-hint { margin-top: 0; text-align: center; color: #52605a; }
+.login-page > a.login-back { margin: 1rem; color: #fff; }
+div.login-page { min-height: 100vh; }
+.toast { position: fixed; inset-inline: 1rem; bottom: 76px; z-index: 20; max-width: 480px; margin: auto; padding: .7rem 1rem; border-radius: 14px; background: var(--ink); color: var(--gold); text-align: center; font-weight: 700; }
+@media (max-width: 800px) {
+  .bottom-nav { grid-template-columns: repeat(4, 1fr); }
+  .bottom-nav a { padding: .8rem .2rem; font-size: .85rem; }
+}
+body.login-page > main { width: 100%; }
+.one-column { margin-top: 2rem; }
